@@ -1,0 +1,11 @@
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\MzansiTechContractors.exe.config
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\MzansiTechContractors.exe
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\bin\Debug\MzansiTechContractors.pdb
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.csproj.AssemblyReference.cache
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.Form1.resources
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.Properties.Resources.resources
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.csproj.GenerateResource.cache
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.csproj.CoreCompileInputs.cache
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.exe
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.pdb
+C:\Users\Toshiba\source\repos\MzansiTechContractors\MzansiTechContractors\obj\Debug\MzansiTechContractors.exe.config

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MzansiTechContractors", "MzansiTechContractors\MzansiTechContractors.csproj", "{5619C0AA-C171-4F8E-A218-FC1B060B495F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MzansiTechContractors.Tests", "MzansiTechContractors.Tests\MzansiTechContractors.Tests.csproj", "{59EA4638-2C58-4C60-B1B3-528B8D2CD61F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5619C0AA-C171-4F8E-A218-FC1B060B495F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5619C0AA-C171-4F8E-A218-FC1B060B495F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5619C0AA-C171-4F8E-A218-FC1B060B495F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5619C0AA-C171-4F8E-A218-FC1B060B495F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59EA4638-2C58-4C60-B1B3-528B8D2CD61F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59EA4638-2C58-4C60-B1B3-528B8D2CD61F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59EA4638-2C58-4C60-B1B3-528B8D2CD61F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59EA4638-2C58-4C60-B1B3-528B8D2CD61F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22DD2954-4F96-46E3-8A84-984D21173F98}
+	EndGlobalSection
+EndGlobal
